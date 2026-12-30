@@ -1,0 +1,23 @@
+# User-uploaded media (keep folders, do not upload local images)
+uploads/packages/*
+uploads/adventures/*
+uploads/destinations/*
+!uploads/packages/.gitkeep
+!uploads/adventures/.gitkeep
+!uploads/destinations/.gitkeep
+
+# Local environment / secrets
+.env
+*.local.php
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
